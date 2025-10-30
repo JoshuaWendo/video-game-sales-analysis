@@ -1,7 +1,5 @@
 # Video Game Sales Analysis
 
-# Video Game Sales Analysis
-
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
 ![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-orange)
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange)
