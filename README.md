@@ -1,5 +1,13 @@
 # Video Game Sales Analysis
 
+# Video Game Sales Analysis
+
+![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
+![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-orange)
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange)
+![GitHub](https://img.shields.io/badge/GitHub-Repository-lightgrey)
+
+
 ## Project Description
 This project analyzes historical video game sales data to uncover trends and patterns in the gaming industry.
 I explore which genres are most popular, how sales have changed over time, and regional differences between North America, Europe, and Japan.
